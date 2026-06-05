@@ -13,8 +13,8 @@ Automated test suite for [TodoMVC React](https://demo.playwright.dev/todomvc/#/)
 - ตรวจสอบว่าติดตั้งสำเร็จ:
 
 ```bash
-node --version    # ต้องได้ v18 ขึ้นไป (tested on v20.17.0)
-npm --version     # ต้องได้เลขเวอร์ชัน
+node --version    # tested on v20.17.0
+npm --version     # v11.0.4
 ```
 
 ### 2. Clone Repository
