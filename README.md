@@ -20,7 +20,7 @@ npm --version     # v11.0.4
 ### 2. Clone Repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Chnpng/playwright-todomvc.git
 cd playwright-todomvc
 ```
 
