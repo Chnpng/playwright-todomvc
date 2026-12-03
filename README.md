@@ -129,4 +129,4 @@ playwright-todomvc/
 
 ## Author
 
-Chanipha — QA Challenge for bluePi Group Inc.
+Chanipha — QA Challenge 
